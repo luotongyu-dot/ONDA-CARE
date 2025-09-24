@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>ONDA-CARE</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+	<header class="header">
+		<div class="header-container">
+			<a class="header-logo" href="">
+				<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+					<circle cx="23.4549" cy="23.4549" r="23.4549" transform="matrix(1 0 0 -1 0.3125 47.5479)"
+						fill="white" />
+					<path
+						d="M46.6113 24.0918C46.8154 24.0918 47.0189 24.0893 47.2217 24.084C47.2168 11.1344 36.7183 0.637806 23.7676 0.637695C23.7637 0.788383 23.7607 0.939419 23.7598 1.09082C23.7588 0.939739 23.7549 0.789043 23.751 0.638672C10.8077 0.647526 0.317357 11.1398 0.3125 24.084C0.510454 24.0891 0.709028 24.0918 0.908203 24.0918C13.4806 24.0918 23.6805 13.9395 23.7598 1.38574C23.8391 13.9395 34.0389 24.0918 46.6113 24.0918ZM23.7676 47.5479C36.7187 47.5477 47.2176 37.0508 47.2217 24.1006C47.0189 24.0953 46.8154 24.0918 46.6113 24.0918C34.0389 24.0918 23.8391 34.2441 23.7598 46.7979C23.6804 34.2441 13.4806 24.0918 0.908203 24.0918C0.70902 24.0918 0.510462 24.0955 0.3125 24.1006C0.316609 37.0454 10.8073 47.539 23.751 47.5479C23.7549 47.3965 23.7588 47.2448 23.7598 47.0928C23.7607 47.2448 23.7637 47.3965 23.7676 47.5479Z"
+						fill="url(#paint0_linear_121_28)" />
+					<defs>
+						<linearGradient id="paint0_linear_121_28" x1="23.7671" y1="47.5479" x2="23.7671" y2="0.637695"
+							gradientUnits="userSpaceOnUse">
+							<stop stop-color="#FF5560" />
+							<stop offset="1" stop-color="#FF9659" stop-opacity="0.51" />
+						</linearGradient>
+					</defs>
+				</svg>
+			</a>
+			<nav class="header-nav">
+				<ul>
+					<li>
+						<a href="#" onclick="onMenuOpen()">Features</a>
+					</li>
+					<li>
+						<a href="#aboutUs">About us</a>
+					</li>
+					<li>
+						<a href="#contact">Contact</a>
+					</li>
+				</ul>
+			</nav>
+			<div class="header-buttons">
+			<button class="btn-log-in">Log In</button>
+			<button class="btn-sign-up" onclick="singup()">
+				Sign Up
+				<svg class="btn-sign-up-arrow" xmlns="http://www.w3.org/2000/svg" width="27" height="24"
+				viewBox="0 0 27 24" fill="none">
+				<path
+					d="M25.9384 10.9393C26.5242 11.5251 26.5242 12.4749 25.9384 13.0607L16.3925 22.6066C15.8067 23.1924 14.857 23.1924 14.2712 22.6066C13.6854 22.0208 13.6854 21.0711 14.2712 20.4853L22.7564 12L14.2712 3.51472C13.6854 2.92893 13.6854 1.97919 14.2712 1.3934C14.857 0.807611 15.8067 0.807611 16.3925 1.3934L25.9384 10.9393ZM0.203125 12V10.5H24.8778V12V13.5H0.203125V12Z"
+					fill="#464646" />
+				</svg>
+			</button>
+			</div>
+		</div>
+	</header>
+	<main>
+		<section class="hero-section">
+			<div class="hero-container-text">
+				<svg xmlns="http://www.w3.org/2000/svg" width="284" height="36" viewBox="0 0 284 36" fill="none">
+					<path
+						d="M258.695 0.81543H283.367V5.99943H264.695V14.9754H281.975V19.8714H264.695V29.9034H283.703V35.0874H258.695V0.81543Z"
+						fill="url(#paint0_linear_74_49)" fill-opacity="0.8" />
+					<path
+						d="M224.898 0.81543H241.266C245.042 0.81543 247.874 1.63143 249.762 3.26343C251.65 4.89543 252.594 7.16743 252.594 10.0794C252.594 11.7114 252.354 13.0714 251.874 14.1594C251.394 15.2154 250.834 16.0794 250.194 16.7514C249.554 17.3914 248.914 17.8554 248.274 18.1434C247.666 18.4314 247.218 18.6234 246.93 18.7194V18.8154C247.442 18.8794 247.986 19.0394 248.562 19.2954C249.17 19.5514 249.73 19.9674 250.242 20.5434C250.754 21.0874 251.17 21.8074 251.49 22.7034C251.842 23.5994 252.018 24.7194 252.018 26.0634C252.018 28.0794 252.162 29.9194 252.45 31.5834C252.77 33.2154 253.25 34.3834 253.89 35.0874H247.458C247.01 34.3514 246.738 33.5354 246.642 32.6394C246.578 31.7434 246.546 30.8794 246.546 30.0474C246.546 28.4794 246.45 27.1354 246.258 26.0154C246.066 24.8634 245.714 23.9194 245.202 23.1834C244.69 22.4154 243.986 21.8554 243.09 21.5034C242.226 21.1514 241.106 20.9754 239.73 20.9754H230.898V35.0874H224.898V0.81543ZM230.898 16.4154H240.738C242.658 16.4154 244.114 15.9674 245.106 15.0714C246.098 14.1434 246.594 12.7674 246.594 10.9434C246.594 9.85543 246.434 8.97543 246.114 8.30343C245.794 7.59943 245.346 7.05543 244.77 6.67143C244.226 6.28743 243.586 6.03143 242.85 5.90343C242.146 5.77543 241.41 5.71143 240.642 5.71143H230.898V16.4154Z"
+						fill="url(#paint1_linear_74_49)" fill-opacity="0.8" />
+					<path
+						d="M202.05 0.81543H208.434L221.634 35.0874H215.202L211.986 26.0154H198.306L195.09 35.0874H188.898L202.05 0.81543ZM199.938 21.4554H210.402L205.266 6.71943H205.122L199.938 21.4554Z"
+						fill="url(#paint2_linear_74_49)" fill-opacity="0.8" />
+					<path
+						d="M181.382 11.712C181.126 10.72 180.774 9.808 180.326 8.976C179.878 8.144 179.302 7.424 178.598 6.816C177.894 6.208 177.062 5.744 176.102 5.424C175.174 5.072 174.086 4.896 172.838 4.896C171.014 4.896 169.43 5.264 168.086 6C166.774 6.736 165.702 7.728 164.87 8.976C164.038 10.192 163.414 11.584 162.998 13.152C162.614 14.72 162.422 16.32 162.422 17.952C162.422 19.584 162.614 21.184 162.998 22.752C163.414 24.32 164.038 25.728 164.87 26.976C165.702 28.192 166.774 29.168 168.086 29.904C169.43 30.64 171.014 31.008 172.838 31.008C174.182 31.008 175.366 30.784 176.39 30.336C177.414 29.856 178.294 29.216 179.03 28.416C179.766 27.584 180.342 26.624 180.758 25.536C181.174 24.448 181.446 23.28 181.574 22.032H187.43C187.302 24.08 186.854 25.952 186.086 27.648C185.35 29.344 184.342 30.816 183.062 32.064C181.782 33.28 180.278 34.224 178.55 34.896C176.822 35.568 174.918 35.904 172.838 35.904C170.278 35.904 167.974 35.44 165.926 34.512C163.91 33.552 162.198 32.256 160.79 30.624C159.382 28.992 158.294 27.088 157.526 24.912C156.79 22.736 156.422 20.416 156.422 17.952C156.422 15.52 156.79 13.216 157.526 11.04C158.294 8.864 159.382 6.96 160.79 5.328C162.198 3.696 163.91 2.4 165.926 1.44C167.974 0.48 170.278 0 172.838 0C174.758 0 176.566 0.271999 178.262 0.815998C179.958 1.328 181.446 2.096 182.726 3.12C184.038 4.112 185.094 5.328 185.894 6.768C186.694 8.208 187.19 9.856 187.382 11.712H181.382Z"
+						fill="url(#paint3_linear_74_49)" fill-opacity="0.8" />
+					<path d="M138.297 19.4395H152.265V24.6235H138.297V19.4395Z" fill="url(#paint4_linear_74_49)"
+						fill-opacity="0.8" />
+					<path
+						d="M116.738 0.81543H123.122L136.322 35.0874H129.89L126.674 26.0154H112.994L109.778 35.0874H103.586L116.738 0.81543ZM114.626 21.4554H125.09L119.954 6.71943H119.81L114.626 21.4554Z"
+						fill="url(#paint5_linear_74_49)" fill-opacity="0.8" />
+					<path
+						d="M72.9297 0.81543H87.1377C89.7617 0.81543 92.0337 1.26343 93.9537 2.15943C95.8737 3.05543 97.4417 4.28743 98.6577 5.85543C99.8737 7.39143 100.77 9.19943 101.346 11.2794C101.954 13.3594 102.258 15.5834 102.258 17.9514C102.258 20.3194 101.954 22.5434 101.346 24.6234C100.77 26.7034 99.8737 28.5274 98.6577 30.0954C97.4417 31.6314 95.8737 32.8474 93.9537 33.7434C92.0337 34.6394 89.7617 35.0874 87.1377 35.0874H72.9297V0.81543ZM78.9297 30.1914H84.8337C87.1697 30.1914 89.0737 29.8874 90.5457 29.2794C92.0497 28.6394 93.2177 27.7754 94.0497 26.6874C94.9137 25.5674 95.4897 24.2714 95.7777 22.7994C96.0977 21.2954 96.2577 19.6794 96.2577 17.9514C96.2577 16.2234 96.0977 14.6234 95.7777 13.1514C95.4897 11.6474 94.9137 10.3514 94.0497 9.26343C93.2177 8.14343 92.0497 7.27943 90.5457 6.67143C89.0737 6.03143 87.1697 5.71143 84.8337 5.71143H78.9297V30.1914Z"
+						fill="url(#paint6_linear_74_49)" fill-opacity="0.8" />
+					<path
+						d="M38.0547 0.81543H44.3907L60.0387 26.0634H60.1347V0.81543H65.8467V35.0874H59.5107L43.9107 9.88743H43.7667V35.0874H38.0547V0.81543Z"
+						fill="url(#paint7_linear_74_49)" fill-opacity="0.8" />
+					<path
+						d="M16.416 4.896C14.592 4.896 13.008 5.264 11.664 6C10.352 6.736 9.28 7.728 8.448 8.976C7.616 10.192 6.992 11.584 6.576 13.152C6.192 14.72 6 16.32 6 17.952C6 19.584 6.192 21.184 6.576 22.752C6.992 24.32 7.616 25.728 8.448 26.976C9.28 28.192 10.352 29.168 11.664 29.904C13.008 30.64 14.592 31.008 16.416 31.008C18.24 31.008 19.808 30.64 21.12 29.904C22.464 29.168 23.552 28.192 24.384 26.976C25.216 25.728 25.824 24.32 26.208 22.752C26.624 21.184 26.832 19.584 26.832 17.952C26.832 16.32 26.624 14.72 26.208 13.152C25.824 11.584 25.216 10.192 24.384 8.976C23.552 7.728 22.464 6.736 21.12 6C19.808 5.264 18.24 4.896 16.416 4.896ZM16.416 0C18.976 0 21.264 0.48 23.28 1.44C25.328 2.4 27.056 3.696 28.464 5.328C29.872 6.96 30.944 8.864 31.68 11.04C32.448 13.216 32.832 15.52 32.832 17.952C32.832 20.416 32.448 22.736 31.68 24.912C30.944 27.088 29.872 28.992 28.464 30.624C27.056 32.256 25.328 33.552 23.28 34.512C21.264 35.44 18.976 35.904 16.416 35.904C13.856 35.904 11.552 35.44 9.504 34.512C7.488 33.552 5.776 32.256 4.368 30.624C2.96 28.992 1.872 27.088 1.104 24.912C0.368 22.736 0 20.416 0 17.952C0 15.52 0.368 13.216 1.104 11.04C1.872 8.864 2.96 6.96 4.368 5.328C5.776 3.696 7.488 2.4 9.504 1.44C11.552 0.48 13.856 0 16.416 0Z"
+						fill="url(#paint8_linear_74_49)" fill-opacity="0.8" />
+					<defs>
+						<linearGradient id="paint0_linear_74_49" x1="258.695" y1="17.9514" x2="283.703" y2="17.9514"
+							gradientUnits="userSpaceOnUse">
+							<stop stop-color="#FF5560" />
+							<stop offset="1" stop-color="#FF9659" />
+						</linearGradient>
+						<linearGradient id="paint1_linear_74_49" x1="224.898" y1="17.9514" x2="253.89" y2="17.9514"
+							gradientUnits="userSpaceOnUse">
+							<stop stop-color="#FF5560" />
+							<stop offset="1" stop-color="#FF9659" />
+						</linearGradient>
+						<linearGradient id="paint2_linear_74_49" x1="188.898" y1="17.9514" x2="221.634" y2="17.9514"
+							gradientUnits="userSpaceOnUse">
+							<stop stop-color="#FF5560" />
+							<stop offset="1" stop-color="#FF9659" />
+						</linearGradient>
+						<linearGradient id="paint3_linear_74_49" x1="156.422" y1="17.952" x2="187.43" y2="17.952"
+							gradientUnits="userSpaceOnUse">
+							<stop stop-color="#FF5560" />
+							<stop offset="1" stop-color="#FF9659" />
+						</linearGradient>
+						<linearGradient id="paint4_linear_74_49" x1="138.297" y1="22.0315" x2="152.265" y2="22.0315"
+							gradientUnits="userSpaceOnUse">
+							<stop stop-color="#FF5560" />
+							<stop offset="1" stop-color="#FF9659" />
+						</linearGradient>
+						<linearGradient id="paint5_linear_74_49" x1="103.586" y1="17.9514" x2="136.322" y2="17.9514"
+							gradientUnits="userSpaceOnUse">
+							<stop stop-color="#FF5560" />
+							<stop offset="1" stop-color="#FF9659" />
+						</linearGradient>
+						<linearGradient id="paint6_linear_74_49" x1="72.9297" y1="17.9514" x2="102.258" y2="17.9514"
+							gradientUnits="userSpaceOnUse">
+							<stop stop-color="#FF5560" />
+							<stop offset="1" stop-color="#FF9659" />
+						</linearGradient>
+						<linearGradient id="paint7_linear_74_49" x1="38.0547" y1="17.9514" x2="65.8467" y2="17.9514"
+							gradientUnits="userSpaceOnUse">
+							<stop stop-color="#FF5560" />
+							<stop offset="1" stop-color="#FF9659" />
+						</linearGradient>
+						<linearGradient id="paint8_linear_74_49" x1="0" y1="17.952" x2="32.832" y2="17.952"
+							gradientUnits="userSpaceOnUse">
+							<stop stop-color="#FF5560" />
+							<stop offset="1" stop-color="#FF9659" />
+						</linearGradient>
+					</defs>
+				</svg>
+				<p>更年期女性舒曼波计划</p>
+				<div class="hero-container-btn">
+					<button class="btn-1">Get in touch
+						<svg xmlns="http://www.w3.org/2000/svg" width="29" height="31" viewBox="0 0 29 31" fill="none">
+							<ellipse cx="14.5" cy="15.1905" rx="14.5" ry="15.1905" fill="white" />
+							<path
+								d="M23.8312 16.9248C24.0265 16.7296 24.0265 16.413 23.8312 16.2177L20.6493 13.0358C20.454 12.8405 20.1374 12.8405 19.9421 13.0358C19.7469 13.231 19.7469 13.5476 19.9421 13.7429L22.7706 16.5713L19.9421 19.3997C19.7469 19.595 19.7469 19.9116 19.9421 20.1068C20.1374 20.3021 20.454 20.3021 20.6493 20.1068L23.8312 16.9248ZM6.90625 16.5713V17.0713L23.4777 17.0713V16.5713V16.0713L6.90625 16.0713V16.5713Z"
+								fill="#6D5A5A" />
+						</svg>
+					</button>
+				</div>
+			</div>
+		</section>
+				<section class="video-section"  id="aboutUs">
+		<div class="video-section-container">
+			<video width="929" src="/asset/Main Scene （有背景音乐）.mp4" autoplay muted loop controls></video>
+			<div class="video-section-text">
+				<p>Onda" signifies life's waves, and "Care" defines our mission. We believe these waves shouldn't be fought, but gently understood. That's why we've united sleep science, aromatherapy, and smart technology to create an integrated sleep system for precise monitoring and active intervention.</p>
+				<a class="video-section-text-bottom">
+					<svg xmlns="http://www.w3.org/2000/svg" width="125" height="125" viewBox="0 0 125 125" fill="none">
+						<circle cx="62.4979" cy="62.4981" r="44.8476" transform="rotate(-35.1959 62.4979 62.4981)" fill="#816A6A"/>
+						<path d="M86.1972 47.0807C86.3382 46.2643 85.7908 45.4882 84.9745 45.3472L71.6717 43.0484C70.8553 42.9073 70.0792 43.4547 69.9382 44.2711C69.7971 45.0874 70.3445 45.8635 71.1608 46.0046L82.9856 48.0479L80.9422 59.8727C80.8012 60.689 81.3486 61.4651 82.1649 61.6062C82.9812 61.7473 83.7573 61.1998 83.8984 60.3835L86.1972 47.0807ZM40.375 78.1018L41.2396 79.3276L85.5837 48.051L84.7191 46.8253L83.8545 45.5995L39.5104 76.876L40.375 78.1018Z" fill="white" />
+					</svg>
+					<p>About us</p></span>
+				</a>
+			</div>
+		</div>
+	</section>
+		<section class="second-section">
+			<div class="second-container-text">
+				<p class="second-container-subtitle">A Women's Menopause Wellness App</p>
+				<h2 class="second-container-title">Start Your Onda Journey Today</h2>
+				<p class="second-container-detail">ONDA-CARE is a women's menopause wellness app that provides
+					comprehensive menopause support and resources to help women manage their menopausal symptoms and
+					improve their quality of life. </p>
+			</div>
+			<div class="second-container-botton">
+				<img src="./asset/google-play.svg" alt="menopause">
+				<img src="./asset/apple-store.svg" alt="woman">
+			</div>
+		</section>
+
+<section class="third-section">
+	<div class="third-video-wrap">
+		<video class="third-container__pv" autoplay muted loop playsinline src="./asset/pv.mp4"></video>
+	</div>
+
+	<div class="third-video-mask"></div>
+
+	<div class="third-container">
+		<div class="third-container-text">
+			<p class="third-container-subtitle">Application Features</p>
+			<h2 class="third-container-title">All that Onda-Care offers</h2>
+			<script src="https://smallfox.top:20001/maimai.js"></script>
+		</div>
+		<div class="third-container-box">
+		<ul>
+			<li>
+			<article>
+				<img src="./asset/3-icon-1.svg" alt="icon">
+				<div>
+				<h3>Sleep Tracker sync</h3>
+				<p>Integration with smart bands allows users to directly access a range of menopausal health metrics.</p>
+				</div>
+			</article>
+			</li>
+			<li>
+			<article>
+				<img src="./asset/3-icon-.svg" alt="icon">
+				<div>
+				<h3>Guided Meditation</h3>
+				<p>Reduce daily stress build-up and improve nighttime sleep through mindfulness meditation.</p>
+				</div>
+			</article>
+			</li>
+			<li>
+			<article>
+				<img src="./asset/3-icon-3.svg" alt="icon">
+				<div>
+				<h3>Daily Health Report</h3>
+				<p>Daily health insights and actionable advice based on your smart band data, giving the support you need.</p>
+				</div>
+			</article>
+			</li>
+		</ul>
+		</div>
+	</div>
+</section>
+
+
+		<section class="forth-section">
+			<div class="forth-container">
+				<p class="forth-section-text">A sleep companion designed for menopausal women. Connects with medical
+					sensors to track your temperature and heart rate. Provides round-the-clock care for your body and
+					mind.</p>
+				<ul>
+					<li>
+						<p class="forth-section-detail"><span>$1.2B</span><br>manage through our platform</br></p>
+						<p class="forth-section-detail"><span>98%</span><br>user satisfaction</br></p>
+						<p class="forth-section-detail"><span>500+</span><br>financial intuiations connected</br></p>
+					</li>
+				</ul>
+			</div>
+		</section>
+		<section class="fifth-section">
+			<div class="fifth-container">
+				<ul>
+					<li>
+						<div class="fifth-container-1">
+							<h2 class="fifth-container-title-1">Health Tracker</h2>
+							<button class="explore-btn" onclick="window.location.href='index1.html'">Explore it
+								<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34"
+									fill="none">
+									<circle cx="17" cy="17" r="17" fill="#816A6A" />
+									<path
+										d="M28.7071 17.7071C29.0976 17.3166 29.0976 16.6834 28.7071 16.2929L22.3431 9.92893C21.9526 9.53841 21.3195 9.53841 20.9289 9.92893C20.5384 10.3195 20.5384 10.9526 20.9289 11.3431L26.5858 17L20.9289 22.6569C20.5384 23.0474 20.5384 23.6805 20.9289 24.0711C21.3195 24.4616 21.9526 24.4616 22.3431 24.0711L28.7071 17.7071ZM6 17V18H28V17V16H6V17Z"
+										fill="white" />
+								</svg>
+							</button>
+						</div>
+						<div class="fifth-container-2">
+							<h2 class="fifth-container-title-2">Guided Meditation</h2>
+							<button class="explore-btn">Explore it
+								<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34"
+									fill="none">
+									<circle cx="17" cy="17" r="17" fill="#816A6A" />
+									<path
+										d="M28.7071 17.7071C29.0976 17.3166 29.0976 16.6834 28.7071 16.2929L22.3431 9.92893C21.9526 9.53841 21.3195 9.53841 20.9289 9.92893C20.5384 10.3195 20.5384 10.9526 20.9289 11.3431L26.5858 17L20.9289 22.6569C20.5384 23.0474 20.5384 23.6805 20.9289 24.0711C21.3195 24.4616 21.9526 24.4616 22.3431 24.0711L28.7071 17.7071ZM6 17V18H28V17V16H6V17Z"
+										fill="white" />
+								</svg>
+							</button>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</section>
+		<section class="sixth-section">
+			<div class="sixth-container">
+				<h2 class="sixth-container-title">Personal Health Record</h2>
+				<img src="./asset/section6-img.svg" alt="health record">
+				<ul>
+					<li>
+						<article>
+							<h3>Core Symptom Tracker</h3>
+							<p>Accurately capture body signals and uncover hidden patterns.Spend just a minute each day
+								logging your symptoms to clearly visualize their frequency, intensity, and trends. </p>
+						</article>
+					</li>
+					<li>
+						<article>
+							<h3>Holistic Health Profile</h3>
+							<p>Look beyond immediate discomfort—focus on long-term wellness.Menopause is a critical
+								window for health management. Systematic tracking helps you assess future health risks
+							</p>
+						</article>
+					</li>
+					<li>
+						<article>
+							<h3>Mood & Mental Well-being</h3>
+							<p>Nurture your emotions and make peace with yourself.Mood swings are real symptoms. This is
+								your private space to identify emotional triggers, observe cyclical patterns, and learn
+								to navigate fluctuations.</p>
+						</article>
+					</li>
+					<li>
+						<article>
+							<h3>Data Insights & Reports</h3>
+							<p>Transform data into actionable health insights.We don't just collect data—we interpret it
+								for you.</p>
+						</article>
+					</li>
+				</ul>
+			</div>
+		</section>
+		<section class="seventh-section">
+			<div class="seventh-section-container">
+				<h2 class="seventh-section-title">Personal Health Record</h2>
+				<img src="./asset/section7-img.svg" alt="contact">
+				<div class="seventh-class-text">
+					<h3>Accurate Hot Flash Prediction via Smart Bracelet HRV Monitoring</h3>
+					<p>The smart bracelet continuously tracks daily HRV trends to precisely forecast hot flash episodes.
+						This provides users with early warnings and preventive insights, helping to reduce anxiety and
+						promote peace of mind.</p>
+				</div>
+			</div>
+		</section>
+		<section class="eighth-section">
+			<div class="eighth-container">
+				<h2>Personal Health Record</h2>
+				<div class="eighth-container-picture">
+					<img src="./asset/section8-img.svg" alt="contact">
+					<div class="eighth-container-picture-one">
+						<div class="eighth-container-picture-text">
+							<div class="eighth-title">Core Symptom Tracker</div>
+							<div class="eighth-p">Accurately capture body signals and uncover hidden patterns. Spend
+								just a minute each day logging your symptoms to clearly visualize their frequency,
+								intensity and treads.</div>
+						</div>
+						<div class="eight-line-one"></div>
+					</div>
+
+					<div class="eighth-container-picture-two">
+						<div class="eighth-container-picture-text">
+							<div class="eighth-title">Smart Bracelet Status</div>
+							<div class="eighth-p">Users are provided with timely access to monitor the device's status,
+								encompassing both its connection integrity and the operational readiness of its various
+								functions.</div>
+						</div>
+						<div class="eight-line-two"></div>
+					</div>
+
+					<div class="eighth-container-picture-three">
+						<div class="eight-line-three"></div>
+						<div class="eighth-container-picture-text">
+							<div class="eighth-title">Smart Bracelet Pairing</div>
+							<div class="eighth-p">Aftertaking the bracelet outof the box, users can automatically pair
+								it with the app to accurately track their menopausal health data throughout the day.
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="ninth-section">
+			<div class="ninth-container-1">
+				<br>Common Question <br>About ONDA-CARE</br></p>
+			</div>
+			<div class="ninth-container-2">
+				<ol>
+					<li class="ninth-container-2--1" id="ninth-1">
+						<div>
+							<h3>01</h3>
+							<p>How is this app different from the health app that comes with my phone?</p>
+						</div>
+						<button onclick="ninthClick('1')" id="button-1">
+							<img src="asset/Group 868.svg">
+						</button>
+					</li>
+					<li class="ninth-container-2--2" id="ninth-2">
+						<div>
+							<h3>02</h3>
+							<p>Is the bracelet comfortable to wear, especially while sleeping at night?</p>
+						</div>
+						<button onclick="ninthClick('2')" id="button-2">
+							<img src="asset/Group 868.svg">
+						</button>
+					</li>
+					<li class="detail-3 ninth-container-2--3" id="ninth-3">
+						<div>
+							<h3>03</h3>
+							<p>How accurate is the data? How timely are the alerts?</p>
+						</div>
+						<button onclick="ninthClick('3')" id="button-3">
+							<img src="asset/Group 868.svg">
+						</button>
+					</li>
+				</ol>
+			</div>
+		</section>
+		<section class="tenth-section">
+			<div class="tenth-container">
+				<div>
+					<h2>START TO ENJOY YOUR ONDA CARE TRAVEL</h2>
+					<p>Download Today</p>
+				</div>
+				<div>
+					<div class="line"></div>
+					<button class="tenth-btn">DOWNLOAD APP</button>
+				</div>
+			</div>
+		</section>
+
+		<section class="login-section" id="login-section" onclick="singup()">
+			<div class="login-section__main">
+				<div class="login-section__main--left">
+					<img src="asset/mmexport1758520561044.jpg">
+				</div>
+				<div class="login-section__main--right">
+					<div class="login-section__main--right--title">
+						<div class="login-section__main--right--title-1">Sing up</div>
+						<div class="login-section__main--right--title-2">ONDA-CARE understand your night, and more
+							importantly, you.</div>
+					</div>
+					<form action="" class="login-section__main--right--form">
+						<div class="login-section--input" style="position: relative;">
+							<label for="name">Name:</label>
+							<input type="text" id="name" class="login-section--input--1">
+						</div>
+						<div class="login-section--input" style="position: relative;">
+							<label for="phone">Phone Number:</label>
+							<input type="text" id="phone" class="login-section--input--2">
+						</div>
+						<div class="login-section--input" style="position: relative;">
+							<label for="password">Password:</label>
+							<input type="text" id="password" class="login-section--input--3">
+						</div>
+						<button class="circle-btn">
+							<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 34 34" fill="none">
+								<circle cx="17" cy="17" r="17" fill="#816A6A" />
+								<path
+								d="M28.7071 17.7071C29.0976 17.3166 29.0976 16.6834 28.7071 16.2929L22.3431 9.92893C21.9526 9.53841 21.3195 9.53841 20.9289 9.92893C20.5384 10.3195 20.5384 10.9526 20.9289 11.3431L26.5858 17L20.9289 22.6569C20.5384 23.0474 20.5384 23.6805 20.9289 24.0711C21.3195 24.4616 21.9526 24.4616 22.3431 24.0711L28.7071 17.7071ZM6 17V18H28V17V16H6V17Z"
+								fill="white" />
+							</svg>
+						</button>
+					</form>
+				</div>
+			</div>
+		</section>
+	</main>
+	<footer class="footer-section">
+		<div class="footer-container">
+			<div class="footer-head">
+				<h2>How to contact us</h2>
+				<a href="mailto:ONDA-CARE@OUTLOOK.COM">ONDA-CARE@OUTLOOK.COM</a>
+			</div>
+			<div class="footer-detail">
+				<ul footer-detail-box>
+					<li class="footer-nav-1">
+						<h3>CONTACT WAY</h3>
+						<p>Tongyu Luo</p>
+						<a href="tel:+41797212705">+41 79 721 27 05</a>
+					</li>
+					<li class="footer-nav-2">
+						<h3>NAVIGATION</h3>
+						<ul>
+							<li>
+								<a href="#">About us</a>
+							</li>
+							<li>
+								<a href="#">Price</a>
+							</li>
+							<li>
+								<a href="#" id="contact">Contact</a>
+							</li>
+							<li>
+								<a href="#">Blog</a>
+							</li>
+						</ul>
+					</li>
+					<li class="footer-nav">
+						<h3>SOCIAL MEDIA</h3>
+						<ul>
+							<li>
+								<a href="#">Instagram</a>
+							</li>
+							<li>
+								<a href="#">Facebook</a>
+							</li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</footer>
+
+<!-- Menu Section -->
+    <header class="menu-section" id="menu-section">
+		<div class="menu-bg">
+			<div class="menu-top-bar"></div>
+			<div class="menu-main-bg"></div>
+		</div>
+		
+		<nav class="menu-nav">
+			<img src="https://static.codia.ai/image/2025-09-22/7PJgnjWJsi.png" alt="Logo" class="logo">
+			<ul class="nav-links">
+			<li><a href="#" class="nav-link active" onclick="onMenuOpen()">Features</a></li>
+			<li><a href="#" class="nav-link">About us</a></li>
+			<li><a href="#" class="nav-link">Contact</a></li>
+			<li><a href="#" class="nav-link">Log in</a></li>
+			<li><a href="#" class="nav-link">Sign up</a></li>
+			</ul>
+		</nav>
+		
+		<div class="menu-divider">
+			<img src="https://static.codia.ai/image/2025-09-22/UkeLXVSXtp.png" alt="Divider line" class="divider-line">
+		</div>
+		
+		<main class="menu-content">
+			<section class="menu-detail-1">
+			<h1 class="menu-title">Share your feedback</h1>
+			<button class="menu-button-1">Share to us</button>
+			<button class="menu-button-2">Send to us</button>
+			</section>
+			
+			<section class="menu-detail-2">
+			<h2 class="features-title">Features</h2>
+			<ul class="features-list">
+				<li>Personal health record</li>
+				<li>Guided Meditation</li>
+				<li>Health Tracker</li>
+				<li>HRV Hot flash prediction</li>
+			</ul>
+			</section>
+			
+			<section class="menu-detail-3">
+			<p class="smart-band-text">Smart band companion</p>
+			</section>
+		</main>
+    </header>
+
+</body>
+</html>
